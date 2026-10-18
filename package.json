@@ -58,6 +58,6 @@
     ]
   },
   "peerDependencies": {
-    "adminforth": "^3.8.2"
+    "adminforth": "^4.0.0"
   }
 }

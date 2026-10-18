@@ -8,9 +8,6 @@ importers:
 
   .:
     dependencies:
-      '@iconify-prerendered/vue-mdi':
-        specifier: ^0.28.1737398331
-        version: 0.28.1737398331(vue@3.5.30)
       vue-suggestion-input:
         specifier: ^1.0.17
         version: 1.0.17
@@ -33,11 +30,6 @@ packages:
   '@babel/types@7.29.0':
     resolution: {integrity: sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==}
     engines: {node: '>=6.9.0'}
-
-  '@iconify-prerendered/vue-mdi@0.28.1737398331':
-    resolution: {integrity: sha512-VzBgRTfdhrUZeuaImPGX+l+Eb94qEQSSLGKKHs6BxQXJV9jPoDGqgQkzsUbZHThC81WQ1aY2EvlhmTgGq9yKEA==}
-    peerDependencies:
-      vue: ^3.0.0
 
   '@jridgewell/sourcemap-codec@1.5.5':
     resolution: {integrity: sha512-cYQ9310grqxueWbl+WuIUIaiUaDcj7WOq5fVhEljNVgRfOUhY9fy2zTvfoqWsnebh8Sl70VScFbICvJnLKB0Og==}
@@ -152,10 +144,6 @@ snapshots:
     dependencies:
       '@babel/helper-string-parser': 7.27.1
       '@babel/helper-validator-identifier': 7.28.5
-
-  '@iconify-prerendered/vue-mdi@0.28.1737398331(vue@3.5.30)':
-    dependencies:
-      vue: 3.5.30
 
   '@jridgewell/sourcemap-codec@1.5.5': {}
 
