@@ -1,6 +1,6 @@
 {
   "name": "@adminforth/text-complete",
-  "version": "1.0.21",
+  "version": "0.0.0-semantic-release",
   "description": "Text completion plugin for adminforth",
   "type": "module",
   "engines": {
