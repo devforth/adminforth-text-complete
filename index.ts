@@ -115,7 +115,7 @@ export default class TextCompletePlugin extends AdminForthPlugin {
         const promptLimit = this.options.expert?.promptInputLimit || 500;
         const inputContext = this.generateRecordContext(
           recordNoField,
-          this.options.expert?.recordContext?.maxFields || 5, 
+          this.options.expert?.recordContext?.maxFields ?? 5, 
           this.options.expert?.recordContext?.maxFieldLength || 300,
           this.options.expert?.recordContext?.splitParts || 5,
         );
