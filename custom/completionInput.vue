@@ -1,18 +1,18 @@
 <template>
   <div
-    class="af-text-complete-input flex gap-2 w-full px-2.5 text-sm leading-5 bg-lightInputBackground text-lightInputText border border-lightInputBorder rounded-default shadow-customLight dark:bg-darkInputBackground dark:text-darkInputText dark:border-darkInputBorder transition-colors"
+    class="af-text-complete-input flex gap-2 w-full px-2.5 text-sm leading-5 bg-surface text-text border border-border-control rounded-default shadow-control transition-colors"
     :class="[
-      column.type === 'text' ? 'min-h-[3.625rem] py-2' : 'py-1.5',
+      column.type === 'text' ? 'min-h-14.5 py-2' : 'py-1.5',
       isFocused
-        ? 'ring-[3px] ring-lightInputFocusRing border-lightInputFocusBorder dark:ring-darkInputFocusRing dark:border-darkInputFocusBorder'
-        : 'hover:border-lightInputBorderHover dark:hover:border-darkInputBorderHover',
+        ? 'ring-[3px] ring-ring border-primary'
+        : 'hover:border-border-control-hover',
     ]"
     @focusin="isFocused = true"
     @focusout="isFocused = false"
   >
     <SuggestionInput
       ref="suggestionInputRef"
-      class="flex-1 min-w-0 !border-0"
+      class="flex-1 min-w-0 border-0!"
       v-model="currentValue"
       :type="column.type"
       :completionRequest="complete"
@@ -46,7 +46,7 @@
           @click.stop="approveCompletion"
           @mousedown.prevent
         >
-          <kbd class="inline-flex items-center h-[18px] px-[5px] rounded border border-lightInputBorder bg-lightInputBackground text-lightInputIconColor font-mono text-[11px] font-normal leading-none dark:border-darkInputBorder dark:bg-darkInputBackground dark:text-darkInputIconColor">
+          <kbd class="inline-flex items-center h-[18px] px-[5px] rounded-sm border border-border-control bg-surface text-text-muted font-mono text-[11px] font-normal leading-none">
             {{ buttonText }}
           </kbd>
         </Button>
@@ -161,6 +161,8 @@ function handleFocus() {
 </script>
 
 <style>
+@reference "@/index.css";
+
 /* Quill sets its own font and line height, the field uses the ones of AFCL Input */
 .af-text-complete-input .ql-container {
   font: inherit;
@@ -171,10 +173,10 @@ function handleFocus() {
 }
 
 .af-text-complete-input .ql-editor.ql-blank::before {
-  @apply text-lightInputPlaceholderText dark:text-darkInputPlaceholderText;
+  @apply text-text-faint;
 }
 
 .af-text-complete-input .ql-container .ql-editor [completer] {
-  @apply not-italic text-lightInputPlaceholderText dark:text-darkInputPlaceholderText;
+  @apply not-italic text-text-faint;
 }
 </style>
