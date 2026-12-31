@@ -134,7 +134,12 @@ async function complete(textBeforeCursor: string) {
   });
 
   isLoading.value = false;
-  
+
+  if (!suggestionInputRef.value?.$el.contains(document.activeElement)) {
+    // SuggestionInput takes the focus back when it shows an answer, so an answer for a field the user has left never arrives
+    return new Promise<string[]>(() => {});
+  }
+
   return res.completion;
 }
 
